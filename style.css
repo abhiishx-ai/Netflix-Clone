@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  z-index: 10;
+}
+
+.logo {
+  width: 120px;
+}
+
+.signin-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url('images/bg.jpg') center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.email-box {
+  margin-top: 20px;
+}
+
+.email-box input {
+  padding: 12px;
+  width: 300px;
+  max-width: 80%;
+}
+
+.email-box button {
+  padding: 12px 20px;
+  background: red;
+  border: none;
+  color: white;
+}
+
+/* FEATURES */
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 40px;
+  border-top: 8px solid #222;
+}
+
+.feature img {
+  width: 400px;
+  max-width: 100%;
+}
+
+.feature .text {
+  max-width: 500px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* FAQ */
+.faq {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.faq-item {
+  max-width: 600px;
+  margin: 10px auto;
+}
+
+.question {
+  background: #333;
+  padding: 15px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.answer {
+  display: none;
+  background: #444;
+  padding: 15px;
+  text-align: left;
+}
+
+/* FOOTER */
+.footer {
+  padding: 40px;
+  border-top: 8px solid #222;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.footer a {
+  color: #999;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE BREAKPOINTS */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .feature {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .reverse {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .logo {
+    width: 90px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .email-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .email-box input,
+  .email-box button {
+    width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
